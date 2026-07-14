@@ -20,3 +20,7 @@
 
 \- Branch naming: feature/\*, fix/\*
 
+## Commit Convention
+
+This project follows Conventional Commits (feat, fix, docs, chore, refactor).
+
